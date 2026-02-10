@@ -1,0 +1,806 @@
+/* style.css - Versión optimizada y 100% responsive */
+:root {
+    --primary-color: #e63946;
+    --secondary-color: #d63384;
+    --accent-color: #9d4edd;
+    --light-pink: #ffcdd2;
+    --dark-text: #5a3d5c;
+    --white: #ffffff;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fce4ec 0%, #f8bbd9 100%);
+    color: var(--dark-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: clamp(1rem, 4vw, 2rem);
+    width: 100%;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: clamp(1.5rem, 5vw, 3rem) 1rem clamp(1rem, 3vw, 2rem);
+    position: relative;
+}
+
+.hearts-decoration {
+    display: flex;
+    justify-content: center;
+    gap: clamp(0.5rem, 2vw, 1rem);
+    margin-bottom: clamp(0.5rem, 2vw, 1rem);
+    font-size: clamp(1.25rem, 3vw, 1.5rem);
+    color: var(--primary-color);
+}
+
+.title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    color: var(--secondary-color);
+    margin-bottom: clamp(0.5rem, 2vw, 1rem);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+    color: var(--accent-color);
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* Contenido principal */
+.main-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(1.5rem, 4vw, 2.5rem);
+    margin: clamp(1.5rem, 4vw, 3rem) 0;
+    align-items: flex-start;
+}
+
+.card {
+    flex: 1 1 100%;
+    min-width: 0;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: clamp(1rem, 3vw, 1.25rem);
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition);
+    border: 2px solid var(--light-pink);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+}
+
+.couple-names {
+    text-align: center;
+    margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.name {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.5rem, 4.5vw, 2.5rem);
+    display: block;
+    line-height: 1.3;
+    word-break: break-word;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.name:hover {
+    transform: scale(1.05);
+}
+
+.name-1 {
+    color: var(--primary-color);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.name-2 {
+    color: #4361ee;
+    font-size: clamp(1.3rem, 3.5vw, 2.2rem);
+}
+
+.heart-divider {
+    font-size: clamp(1.25rem, 3vw, 2rem);
+    color: var(--primary-color);
+    margin: clamp(0.5rem, 2vw, 1rem) 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+.love-letter {
+    line-height: 1.8;
+    font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+    text-align: justify;
+    margin-bottom: clamp(1.5rem, 4vw, 2rem);
+    padding: 0 clamp(0.5rem, 2vw, 1rem);
+    min-height: auto;
+}
+
+.love-letter p {
+    margin-bottom: clamp(0.75rem, 2vw, 1rem);
+}
+
+.signature {
+    text-align: right;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+    color: var(--secondary-color);
+    margin-top: clamp(1.5rem, 4vw, 2rem);
+    font-weight: bold;
+}
+
+.date {
+    text-align: center;
+    font-style: italic;
+    color: var(--accent-color);
+    margin-top: clamp(0.5rem, 2vw, 1rem);
+    font-weight: 500;
+    font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+/* Galería de fotos */
+.photo-gallery {
+    flex: 1 1 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: clamp(1rem, 3vw, 1.25rem);
+    margin-top: clamp(1rem, 3vw, 1.5rem);
+}
+
+.photo-frame {
+    border-radius: clamp(0.75rem, 2vw, 1rem);
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    aspect-ratio: 1/1;
+    transition: var(--transition);
+    border: 3px solid #f8bbd9;
+    background: linear-gradient(135deg, #fce4ec, #f8bbd9);
+}
+
+.photo-frame:hover {
+    transform: scale(1.05);
+}
+
+.photo-frame.main-photo {
+    grid-column: 1 / -1;
+    aspect-ratio: 16/9;
+    background: linear-gradient(135deg, #ffcdd2, #f8bbd9);
+}
+
+.photo-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--accent-color);
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    text-align: center;
+    padding: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.photo-placeholder i {
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    margin-bottom: clamp(0.5rem, 2vw, 1rem);
+    color: var(--primary-color);
+}
+
+.photo-placeholder small {
+    font-size: clamp(0.8rem, 2vw, 1rem);
+    margin-top: 0.5rem;
+    color: var(--secondary-color);
+}
+
+/* Dedicatoria de canción */
+.song-dedication {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(248, 187, 217, 0.8));
+    border-radius: clamp(0.75rem, 2vw, 1rem);
+    padding: clamp(1.25rem, 3vw, 1.5rem);
+    margin: clamp(1.5rem, 4vw, 2rem) auto;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary-color);
+    width: 100%;
+}
+
+.song-dedication h3 {
+    color: var(--secondary-color);
+    margin-bottom: clamp(0.75rem, 2vw, 1rem);
+    font-size: clamp(1.25rem, 3vw, 1.8rem);
+}
+
+.song-dedication h3 i {
+    color: var(--primary-color);
+    margin-right: clamp(0.25rem, 1vw, 0.5rem);
+}
+
+.song-title {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    color: var(--dark-text);
+    font-weight: 600;
+    margin-bottom: clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.song-message {
+    font-style: italic;
+    color: var(--accent-color);
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+
+/* Controles interactivos */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: clamp(0.75rem, 2vw, 1.25rem);
+    margin: clamp(1.5rem, 4vw, 2rem) auto;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 800px;
+}
+
+.btn {
+    padding: clamp(0.75rem, 2vw, 1rem) clamp(1.25rem, 3vw, 1.5rem);
+    border: none;
+    border-radius: 50px;
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.5rem, 1.5vw, 0.75rem);
+    box-shadow: var(--shadow);
+    min-width: min(200px, 100%);
+    flex: 1 1 auto;
+    min-height: 50px;
+    touch-action: manipulation;
+}
+
+.btn-heart {
+    background: linear-gradient(90deg, var(--primary-color), #ff8fab);
+    color: white;
+}
+
+.btn-music {
+    background: linear-gradient(90deg, #4361ee, #4cc9f0);
+    color: white;
+}
+
+.btn-message {
+    background: linear-gradient(90deg, var(--accent-color), #c77dff);
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Reproductor de música */
+.music-player {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: clamp(1rem, 3vw, 1.25rem);
+    padding: clamp(1.25rem, 3vw, 1.5rem);
+    margin: clamp(1.5rem, 4vw, 2rem) auto;
+    max-width: 600px;
+    box-shadow: var(--shadow);
+    display: none;
+    border: 2px solid #bbdefb;
+    width: 100%;
+}
+
+.music-player.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+.player-header {
+    text-align: center;
+    margin-bottom: clamp(1rem, 3vw, 1.25rem);
+    color: var(--dark-text);
+}
+
+.player-header h3 {
+    color: #4361ee;
+    margin-bottom: clamp(0.5rem, 1.5vw, 0.75rem);
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+}
+
+.now-playing {
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.audio-container {
+    margin: clamp(1rem, 3vw, 1.25rem) 0;
+}
+
+audio {
+    width: 100%;
+    border-radius: 10px;
+    height: 40px;
+}
+
+.player-controls {
+    margin-top: clamp(1.25rem, 3vw, 1.5rem);
+}
+
+.progress-container {
+    width: 100%;
+    height: 8px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    width: 0%;
+    border-radius: 4px;
+    transition: width 0.1s linear;
+}
+
+.time-display {
+    display: flex;
+    justify-content: space-between;
+    font-size: clamp(0.8rem, 2vw, 0.9rem);
+    color: #666;
+    margin-bottom: clamp(1rem, 3vw, 1.25rem);
+}
+
+.control-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(1rem, 3vw, 1.5rem);
+    margin-top: clamp(1rem, 3vw, 1.25rem);
+    flex-wrap: wrap;
+}
+
+.player-btn {
+    background: none;
+    border: none;
+    font-size: clamp(1.25rem, 3vw, 1.8rem);
+    color: var(--secondary-color);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    padding: clamp(0.5rem, 1.5vw, 0.75rem);
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    touch-action: manipulation;
+}
+
+.player-btn:hover {
+    transform: scale(1.2);
+}
+
+.play-btn {
+    font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+    background-color: #e3f2fd;
+    border-radius: 50%;
+    width: clamp(50px, 10vw, 60px);
+    height: clamp(50px, 10vw, 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.volume-btn {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+}
+
+#volumeSlider {
+    width: min(150px, 30vw);
+    height: 6px;
+    -webkit-appearance: none;
+    background: #e0e0e0;
+    border-radius: 3px;
+    outline: none;
+}
+
+#volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: clamp(16px, 3vw, 20px);
+    height: clamp(16px, 3vw, 20px);
+    border-radius: 50%;
+    background: var(--secondary-color);
+    cursor: pointer;
+}
+
+.song-info {
+    margin-top: clamp(1rem, 3vw, 1.25rem);
+    text-align: center;
+    color: var(--accent-color);
+    font-style: italic;
+    padding: clamp(0.75rem, 2vw, 1rem);
+    background-color: #f3e5f5;
+    border-radius: 10px;
+    font-size: clamp(0.85rem, 2vw, 1rem);
+}
+
+.song-info i {
+    color: var(--primary-color);
+    margin-right: clamp(0.25rem, 1vw, 0.5rem);
+}
+
+.audio-status {
+    margin-top: clamp(1rem, 3vw, 1.25rem);
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #6c757d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.audio-status i {
+    color: var(--primary-color);
+}
+
+/* Mensaje especial */
+.special-message {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: clamp(1rem, 3vw, 1.25rem);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    margin: clamp(1.5rem, 4vw, 2rem) auto;
+    max-width: 800px;
+    box-shadow: var(--shadow);
+    display: none;
+    text-align: center;
+    border: 2px solid var(--light-pink);
+    width: 100%;
+}
+
+.special-message.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+.message-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.75rem, 5vw, 2.8rem);
+    color: var(--secondary-color);
+    margin-bottom: clamp(1.25rem, 3vw, 1.5rem);
+    line-height: 1.2;
+}
+
+.message-content {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    line-height: 1.8;
+    margin-bottom: clamp(1.25rem, 3vw, 1.5rem);
+}
+
+.message-content p {
+    margin-bottom: clamp(0.75rem, 2vw, 1rem);
+}
+
+.love-promise {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.75rem, 2vw, 1.25rem);
+    margin: clamp(1.25rem, 3vw, 1.5rem) 0;
+    padding: clamp(1rem, 3vw, 1.25rem);
+    background-color: #fce4ec;
+    border-radius: clamp(0.75rem, 2vw, 1rem);
+    flex-wrap: wrap;
+}
+
+.love-promise i {
+    color: var(--primary-color);
+    font-size: clamp(1.25rem, 3vw, 2rem);
+}
+
+.love-promise p {
+    margin: 0;
+    font-weight: 600;
+    color: var(--secondary-color);
+    font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+}
+
+.final-message {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 600;
+    color: var(--accent-color);
+    margin-top: clamp(1.25rem, 3vw, 1.5rem) !important;
+}
+
+.hearts-animation {
+    margin-top: clamp(1.25rem, 3vw, 1.5rem);
+    font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+    color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    gap: clamp(0.75rem, 2vw, 1.25rem);
+    flex-wrap: wrap;
+}
+
+.hearts-animation i {
+    animation: heartbeat 1.5s infinite;
+}
+
+.hearts-animation i:nth-child(1) { animation-delay: 0s; }
+.hearts-animation i:nth-child(2) { animation-delay: 0.3s; }
+.hearts-animation i:nth-child(3) { animation-delay: 0.6s; }
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    margin-top: clamp(1.5rem, 4vw, 2rem);
+    color: var(--accent-color);
+    font-size: clamp(0.8rem, 2vw, 0.9rem);
+    border-top: 2px solid rgba(157, 78, 221, 0.2);
+    background-color: rgba(255, 255, 255, 0.8);
+    width: 100%;
+}
+
+footer p:first-child {
+    font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+    color: var(--secondary-color);
+    margin-bottom: clamp(0.5rem, 1.5vw, 0.75rem);
+    font-weight: 600;
+}
+
+/* Corazones Flotantes */
+.floating-hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.floating-heart {
+    position: absolute;
+    color: rgba(230, 57, 70, 0.3);
+    font-size: clamp(16px, 3vw, 24px);
+    animation: float 8s infinite ease-in-out;
+}
+
+/* Animaciones */
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(10deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .photo-gallery {
+        order: -1;
+    }
+    
+    .controls {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .love-promise {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .control-buttons {
+        gap: 0.75rem;
+    }
+    
+    .player-btn {
+        min-width: 50px;
+        min-height: 50px;
+    }
+    
+    audio {
+        height: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 0.75rem;
+    }
+    
+    .card {
+        padding: 1rem;
+    }
+    
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+    
+    .photo-frame.main-photo {
+        aspect-ratio: 4/3;
+    }
+    
+    .controls {
+        gap: 0.5rem;
+    }
+    
+    .btn {
+        min-height: 45px;
+        font-size: 0.9rem;
+    }
+    
+    .special-message {
+        padding: 1rem;
+    }
+    
+    .music-player {
+        padding: 1rem;
+    }
+    
+    .player-btn {
+        min-width: 40px;
+        min-height: 40px;
+    }
+}
+
+@media (max-width: 320px) {
+    .title {
+        font-size: 1.75rem;
+    }
+    
+    .name {
+        font-size: 1.5rem;
+    }
+    
+    .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .control-buttons {
+        flex-direction: column;
+    }
+}
+
+/* Para móviles en horizontal */
+@media (max-height: 500px) and (orientation: landscape) {
+    .container {
+        padding: 0.5rem;
+    }
+    
+    header {
+        padding: 0.5rem;
+    }
+    
+    .card {
+        margin: 0.5rem auto;
+        padding: 0.75rem;
+    }
+    
+    .love-letter {
+        font-size: 0.9rem;
+    }
+    
+    .controls {
+        margin: 0.5rem auto;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    
+    .btn {
+        min-height: 40px;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.8rem;
+    }
+}
+
+/* Pantallas grandes */
+@media (min-width: 1200px) {
+    .container {
+        padding: 2rem;
+    }
+    
+    .main-content {
+        flex-wrap: nowrap;
+    }
+    
+    .card {
+        flex: 1 1 60%;
+    }
+    
+    .photo-gallery {
+        flex: 1 1 40%;
+        margin-top: 0;
+    }
+}
+
+/* Optimización para táctil */
+@media (hover: none) and (pointer: coarse) {
+    .btn:hover, .card:hover, .photo-frame:hover, .player-btn:hover {
+        transform: none;
+    }
+    
+    .btn:active, .player-btn:active {
+        transform: scale(0.95);
+    }
+}

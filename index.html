@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta de Amor - Irvin para Josselyn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+</head>
+<body>
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <div class="container">
+        <header>
+            <div class="hearts-decoration">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+            <h1 class="title">Mi Carta de Amor</h1>
+            <p class="subtitle">14 de febrero - Día de San Valentín</p>
+        </header>
+
+        <div class="main-content">
+            <div class="card">
+                <div class="couple-names">
+                    <span class="name name-1">Para mi amor: Josselyn Galarza</span>
+                    <div class="heart-divider">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <span class="name name-2">De tu Irvin</span>
+                </div>
+
+                <div class="love-letter" id="loveLetter">
+                    <!-- El contenido se llenará con JavaScript -->
+                </div>
+
+                <div class="signature">Con todo mi amor</div>
+                <div class="date">14 de febrero de 2024</div>
+            </div>
+
+            <div class="photo-gallery">
+                <div class="photo-frame main-photo">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-heart"></i>
+                        <span>Mi Josselyn</span>
+                        <small>Mi razón de sonreír</small>
+                    </div>
+                </div>
+                <div class="photo-frame">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-kiss-wink-heart"></i>
+                        <span>Nuestro Amor</span>
+                    </div>
+                </div>
+                <div class="photo-frame">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-glass-cheers"></i>
+                        <span>Nuestra Felicidad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Canción especial -->
+        <div class="song-dedication">
+            <h3><i class="fas fa-music"></i> Canción dedicada a ti</h3>
+            <p class="song-title">"Ángel" - Elefante</p>
+            <p class="song-message">Porque eres mi ángel, mi razón para creer en el amor</p>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-heart" id="btnHeart">
+                <i class="fas fa-heart"></i> Enviarte corazones
+            </button>
+            <button class="btn btn-music" id="btnMusic">
+                <i class="fas fa-play"></i> Escuchar nuestra canción
+            </button>
+            <button class="btn btn-message" id="btnMessage">
+                <i class="fas fa-envelope"></i> Mensaje secreto
+            </button>
+        </div>
+
+        <!-- Reproductor de música -->
+        <div class="music-player" id="musicPlayer">
+            <div class="player-header">
+                <h3><i class="fas fa-headphones"></i> Nuestra Canción</h3>
+                <p class="now-playing">Ángel - Elefante</p>
+            </div>
+            
+            <div class="audio-container">
+                <audio id="audioPlayer">
+                    <!-- El audio se cargará dinámicamente -->
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+            
+            <div class="player-controls">
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="time-display">
+                    <span id="currentTime">0:00</span> / 
+                    <span id="duration">0:00</span>
+                </div>
+                <div class="control-buttons">
+                    <button class="player-btn" id="rewindBtn">
+                        <i class="fas fa-backward"></i>
+                    </button>
+                    <button class="player-btn play-btn" id="playPauseBtn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <button class="player-btn" id="forwardBtn">
+                        <i class="fas fa-forward"></i>
+                    </button>
+                    <button class="player-btn volume-btn" id="volumeBtn">
+                        <i class="fas fa-volume-up"></i>
+                    </button>
+                    <input type="range" id="volumeSlider" min="0" max="100" value="80">
+                </div>
+            </div>
+            
+            <div class="song-info">
+                <p><i class="fas fa-heart"></i> Esta canción me recuerda a ti cada vez que la escucho</p>
+            </div>
+            
+            <div class="audio-status" id="audioStatus">
+                <i class="fas fa-spinner fa-spin"></i> Cargando música...
+            </div>
+        </div>
+
+        <!-- Mensaje especial -->
+        <div class="special-message" id="specialMessage">
+            <h2 class="message-title">Para mi ángel, Josselyn</h2>
+            <div class="message-content">
+                <p>Mi amor, cada día a tu lado es un regalo que atesoro con todo mi corazón.</p>
+                <p>Eres la luz que ilumina mis días y la razón por la que creo en el destino.</p>
+                <p>Te amo más de lo que las palabras pueden expresar.</p>
+                <div class="love-promise">
+                    <i class="fas fa-heart"></i>
+                    <p>Prometo amarte, cuidarte y hacerte feliz todos los días de mi vida.</p>
+                    <i class="fas fa-heart"></i>
+                </div>
+                <p class="final-message">Feliz Día de San Valentín, mi amor.</p>
+            </div>
+            <div class="hearts-animation">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Carta de amor creada con ❤️ por Irvin Mora para Josselyn Galarza</p>
+        <p class="footer-year">© 2024 - Con todo mi amor para ti</p>
+    </footer>
+
+    <!-- Audio oculto -->
+    <audio id="angelAudio" preload="metadata">
+        <!-- MÚLTIPLES RUTAS PARA ASEGURAR FUNCIONAMIENTO -->
+        <!-- PRIMERO: Ruta actual (elefante-angel.mp3) -->
+        <source src="audio/elefante-angel.mp3" type="audio/mpeg">
+        
+        <!-- SEGUNDO: Ruta con nombre original (Elefante - Ángel.mp3) -->
+        <source src="audio/Elefante - Ángel.mp3" type="audio/mpeg">
+        
+        <!-- TERCERO: Ruta codificada -->
+        <source src="audio/Elefante%20-%20%C3%81ngel.mp3" type="audio/mpeg">
+        
+        <!-- CUARTO: Archivo en carpeta raíz -->
+        <source src="elefante-angel.mp3" type="audio/mpeg">
+        
+        <!-- QUINTO: Archivo original en raíz -->
+        <source src="Elefante - Ángel.mp3" type="audio/mpeg">
+        
+        <!-- SEXTO: Simple música -->
+        <source src="musica.mp3" type="audio/mpeg">
+        
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
