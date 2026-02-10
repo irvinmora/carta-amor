@@ -213,7 +213,7 @@ class LoveLetterApp {
     typeWriterEffect() {
         if (!this.elements.loveLetter) return;
         
-        const text = `Mi querida Josselyn,
+        const text = `Mi vida "Josselyn",
 
 Desde que llegaste a mi vida, cada día es más brillante. Tu amor ha transformado mi mundo de manera que nunca imaginé posible. Eres mi sueño hecho realidad, mi paz en la tormenta y la razón de mi felicidad.
 
